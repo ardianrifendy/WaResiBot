@@ -1,0 +1,34 @@
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Environment & Secrets — JANGAN di-commit!
+.env
+credentials.json
+
+# WhatsApp session (scan ulang QR di PC baru)
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Database lokal
+data/
+*.db
+
+# Log
+bot.log
+*.log
+
+# Script utility (tidak perlu di repo)
+debug.js
+debug_stock.js
+sort_stock.js
+migrate_stock.js
+makeico.js
+
+# Zip & build artifacts
+*.zip
+bot-whatsapp/
+
+# OS
+.DS_Store
+Thumbs.db
